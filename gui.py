@@ -629,6 +629,7 @@ class NoteItem(QGraphicsItem):
         self.setFlag(QGraphicsItem.ItemIsSelectable)
         self.setZValue(3)
         self.setPos(note.x, note.y)
+        self.setRotation(getattr(note, "rot", 0))
         self.layout()
 
     def layout(self):
@@ -772,7 +773,7 @@ class FolioScene(QGraphicsScene):
             for it in els:
                 obstacles.extend(it.inner_text_rects())
             for it in self.items():
-                if isinstance(it, NoteItem):
+                if isinstance(it, NoteItem) and not it.note.rot:
                     r = it.mapToScene(it.base_rect).boundingRect()
                     blocks.append((("note", it.note.id), (r.left(), r.top(), r.right(), r.bottom()),
                                    r.width(), r.height(), None, "free"))
@@ -787,7 +788,7 @@ class FolioScene(QGraphicsScene):
                 if it.num_pos is not None:
                     it.prepareGeometryChange()
                     it.rect = it.rect.united(QRectF(it.num_pos[0] - 90, it.num_pos[1] - 90, 200, 190))
-            if isinstance(it, NoteItem) and ("note", it.note.id) in pos:
+            if isinstance(it, NoteItem) and not it.note.rot and ("note", it.note.id) in pos:
                 x, y = pos[("note", it.note.id)]
                 r = it.mapToScene(it.base_rect).boundingRect()
                 it.set_offset(x - r.left(), y - r.top())
@@ -1477,7 +1478,7 @@ class PropertyPanel(QScrollArea):
             self.field(tr("Société"), p.company, lambda v: setattr(p, "company", v))
         elif len(objs) > 1:
             self.title(tr("{0} objets sélectionnés").format(len(objs)))
-            if any(k == "element" for k, _ in objs):
+            if any(k in ("element", "note") for k, _ in objs):
                 self.rotation_row(None)
             self.form.addRow(QLabel(tr("R : pivoter · M : miroir · Suppr : effacer\nCtrl+C / Ctrl+V : copier-coller")))
         else:
@@ -1500,6 +1501,7 @@ class PropertyPanel(QScrollArea):
                 self.first = ed
                 self.field(tr("Taille"), str(o.size), lambda v: setattr(o, "size", int(v) if v.isdigit() else o.size),
                            ["8", "10", "12", "14", "18", "24", "32"])
+                self.rotation_row(o)
         self.setWidget(box)
         if old:
             old.deleteLater()
@@ -2779,8 +2781,17 @@ class MainWindow(QMainWindow):
     def transform_selection(self, fn):
         if self.mode == "sim":
             return
-        els = [o for k, o in self.selected_objects() if k == "element"]
+        sel = self.selected_objects()
+        els = [o for k, o in sel if k == "element"]
+        notes = [o for k, o in sel if k == "note"]
+        for n in notes:   # les textes se tournent aussi (pas de miroir)
+            try:
+                fn(n)
+            except AttributeError:
+                pass
         if not els:
+            if notes:
+                self.commit()
             return
         f = self.current_folio()
         ids = {e.id for e in els}

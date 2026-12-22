@@ -67,15 +67,15 @@ class Wire:
 
 
 class Note:
-    def __init__(self, id, x, y, text, size=10):
-        self.id, self.x, self.y, self.text, self.size = id, x, y, text, size
+    def __init__(self, id, x, y, text, size=10, rot=0):
+        self.id, self.x, self.y, self.text, self.size, self.rot = id, x, y, text, size, rot
 
     def to_dict(self):
-        return dict(id=self.id, x=self.x, y=self.y, text=self.text, size=self.size)
+        return dict(id=self.id, x=self.x, y=self.y, text=self.text, size=self.size, rot=self.rot)
 
     @classmethod
     def from_dict(cls, d):
-        return cls(d["id"], d["x"], d["y"], d.get("text", ""), d.get("size", 10))
+        return cls(d["id"], d["x"], d["y"], d.get("text", ""), d.get("size", 10), d.get("rot", 0))
 
 
 class Folio:
