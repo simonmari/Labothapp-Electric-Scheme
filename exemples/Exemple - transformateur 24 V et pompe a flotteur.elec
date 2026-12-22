@@ -1,0 +1,646 @@
+{
+ "format": "editeur-elec",
+ "version": 1,
+ "title": "Exemple : commande 24 V alternatif par transformateur (pompe à flotteur)",
+ "author": "",
+ "company": "",
+ "next_id": 39,
+ "folios": [
+  {
+   "id": 2,
+   "title": "Transformateur 230/24 V AC et pompe",
+   "indice": "A",
+   "date": "09/12/2026",
+   "elements": [
+    {
+     "id": 3,
+     "sym": "res1",
+     "x": 150,
+     "y": 100,
+     "rot": 0,
+     "mirror": false,
+     "tag": "G1",
+     "label": "Arrivée 230 V",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 4,
+     "sym": "disj2",
+     "x": 130,
+     "y": 190,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q1",
+     "label": "Protection",
+     "params": {
+      "In": "10"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 7,
+     "sym": "transfo",
+     "x": 140,
+     "y": 320,
+     "rot": 0,
+     "mirror": false,
+     "tag": "T1",
+     "label": "Transformateur 230/24 V",
+     "params": {
+      "Vp": "230",
+      "Vs": "24",
+      "P": "63"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 10,
+     "sym": "fusible",
+     "x": 130,
+     "y": 400,
+     "rot": 0,
+     "mirror": false,
+     "tag": "F1",
+     "label": "Fusible 24 V",
+     "params": {
+      "In": "2"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 12,
+     "sym": "sel",
+     "x": 130,
+     "y": 480,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S1",
+     "label": "Auto / Arrêt",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 14,
+     "sym": "sel",
+     "x": 130,
+     "y": 560,
+     "rot": 0,
+     "mirror": false,
+     "tag": "B1",
+     "label": "Flotteur (niveau haut)",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 16,
+     "sym": "km",
+     "x": 130,
+     "y": 660,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM1",
+     "label": "Contacteur pompe 24 V",
+     "params": {
+      "V": "24"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 18,
+     "sym": "bpno",
+     "x": 210,
+     "y": 560,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S2",
+     "label": "Marche manuelle",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 24,
+     "sym": "voyant",
+     "x": 230,
+     "y": 660,
+     "rot": 0,
+     "mirror": false,
+     "tag": "H1",
+     "label": "Pompe en marche",
+     "params": {
+      "couleur": "vert",
+      "V": "24",
+      "P": "1"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 29,
+     "sym": "cno",
+     "x": 500,
+     "y": 420,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM1",
+     "label": "",
+     "params": {
+      "num": "1-2"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 30,
+     "sym": "cno",
+     "x": 540,
+     "y": 420,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM1",
+     "label": "",
+     "params": {
+      "num": "3-4"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 31,
+     "sym": "mot1",
+     "x": 530,
+     "y": 520,
+     "rot": 0,
+     "mirror": false,
+     "tag": "M1",
+     "label": "Pompe de relevage",
+     "params": {
+      "P": "750"
+     },
+     "fab": "",
+     "ref": ""
+    }
+   ],
+   "wires": [
+    {
+     "id": 5,
+     "pts": [
+      [
+       130,
+       110
+      ],
+      [
+       130,
+       170
+      ]
+     ],
+     "num": "L",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 6,
+     "pts": [
+      [
+       150,
+       110
+      ],
+      [
+       150,
+       170
+      ]
+     ],
+     "num": "N",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 8,
+     "pts": [
+      [
+       130,
+       210
+      ],
+      [
+       130,
+       240
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 33,
+     "pts": [
+      [
+       130,
+       240
+      ],
+      [
+       130,
+       290
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 9,
+     "pts": [
+      [
+       150,
+       210
+      ],
+      [
+       150,
+       250
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 35,
+     "pts": [
+      [
+       150,
+       250
+      ],
+      [
+       150,
+       290
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 11,
+     "pts": [
+      [
+       130,
+       350
+      ],
+      [
+       130,
+       380
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 13,
+     "pts": [
+      [
+       130,
+       420
+      ],
+      [
+       130,
+       460
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 15,
+     "pts": [
+      [
+       130,
+       500
+      ],
+      [
+       130,
+       520
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 20,
+     "pts": [
+      [
+       130,
+       520
+      ],
+      [
+       130,
+       540
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 17,
+     "pts": [
+      [
+       130,
+       580
+      ],
+      [
+       130,
+       600
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 22,
+     "pts": [
+      [
+       130,
+       600
+      ],
+      [
+       130,
+       620
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 26,
+     "pts": [
+      [
+       130,
+       620
+      ],
+      [
+       130,
+       640
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 19,
+     "pts": [
+      [
+       130,
+       520
+      ],
+      [
+       210,
+       520
+      ],
+      [
+       210,
+       540
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 21,
+     "pts": [
+      [
+       210,
+       580
+      ],
+      [
+       210,
+       600
+      ],
+      [
+       130,
+       600
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 23,
+     "pts": [
+      [
+       150,
+       350
+      ],
+      [
+       150,
+       370
+      ],
+      [
+       300,
+       370
+      ],
+      [
+       300,
+       700
+      ],
+      [
+       230,
+       700
+      ]
+     ],
+     "num": "6",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 28,
+     "pts": [
+      [
+       230,
+       700
+      ],
+      [
+       130,
+       700
+      ],
+      [
+       130,
+       680
+      ]
+     ],
+     "num": "6",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 25,
+     "pts": [
+      [
+       130,
+       620
+      ],
+      [
+       230,
+       620
+      ],
+      [
+       230,
+       640
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 27,
+     "pts": [
+      [
+       230,
+       680
+      ],
+      [
+       230,
+       700
+      ]
+     ],
+     "num": "6",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 32,
+     "pts": [
+      [
+       130,
+       240
+      ],
+      [
+       500,
+       240
+      ],
+      [
+       500,
+       400
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 34,
+     "pts": [
+      [
+       150,
+       250
+      ],
+      [
+       540,
+       250
+      ],
+      [
+       540,
+       400
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 36,
+     "pts": [
+      [
+       500,
+       440
+      ],
+      [
+       500,
+       470
+      ],
+      [
+       520,
+       470
+      ],
+      [
+       520,
+       500
+      ]
+     ],
+     "num": "8",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 37,
+     "pts": [
+      [
+       540,
+       440
+      ],
+      [
+       540,
+       500
+      ]
+     ],
+     "num": "9",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 38,
+     "pts": [
+      [
+       170,
+       110
+      ],
+      [
+       170,
+       130
+      ],
+      [
+       620,
+       130
+      ],
+      [
+       620,
+       530
+      ],
+      [
+       560,
+       530
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    }
+   ],
+   "notes": [
+    {
+     "id": 39,
+     "x": 680,
+     "y": 200,
+     "text": "Le circuit de commande est en 24 V ALTERNATIF (transformateur) : points jaunes.\nEssai : F5, clic sur S1 (Auto), puis clic sur B1 (le flotteur monte) : la pompe démarre.\nNouveau clic sur B1 : elle s'arrête. S2 : marche manuelle tant qu'on appuie.",
+     "size": 9
+    }
+   ]
+  }
+ ],
+ "symbols": {}
+}

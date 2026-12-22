@@ -1,0 +1,1442 @@
+{
+ "format": "editeur-elec",
+ "version": 1,
+ "title": "Exemple : inverseur de sens de marche",
+ "author": "",
+ "company": "",
+ "next_id": 91,
+ "folios": [
+  {
+   "id": 2,
+   "title": "Puissance : inversion de sens",
+   "indice": "A",
+   "date": "09/12/2026",
+   "elements": [
+    {
+     "id": 3,
+     "sym": "res3",
+     "x": 200,
+     "y": 100,
+     "rot": 0,
+     "mirror": false,
+     "tag": "G1",
+     "label": "Arrivée 400 V",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 4,
+     "sym": "discmot",
+     "x": 160,
+     "y": 200,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q1",
+     "label": "Disjoncteur moteur",
+     "params": {
+      "In": "6"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 8,
+     "sym": "cpuis",
+     "x": 160,
+     "y": 320,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM1",
+     "label": "Avant",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 9,
+     "sym": "cpuis",
+     "x": 400,
+     "y": 320,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM2",
+     "label": "Arrière",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 19,
+     "sym": "relth",
+     "x": 160,
+     "y": 440,
+     "rot": 0,
+     "mirror": false,
+     "tag": "F1",
+     "label": "Relais thermique",
+     "params": {
+      "Ir": "4"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 29,
+     "sym": "mot3",
+     "x": 180,
+     "y": 560,
+     "rot": 0,
+     "mirror": false,
+     "tag": "M1",
+     "label": "Convoyeur",
+     "params": {
+      "P": "1100"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 34,
+     "sym": "fsuiv",
+     "x": 560,
+     "y": 230,
+     "rot": 0,
+     "mirror": false,
+     "tag": "",
+     "label": "vers commande",
+     "params": {
+      "nom": "L1"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 35,
+     "sym": "fsuiv",
+     "x": 560,
+     "y": 160,
+     "rot": 0,
+     "mirror": false,
+     "tag": "",
+     "label": "",
+     "params": {
+      "nom": "N"
+     },
+     "fab": "",
+     "ref": ""
+    }
+   ],
+   "wires": [
+    {
+     "id": 5,
+     "pts": [
+      [
+       160,
+       110
+      ],
+      [
+       160,
+       180
+      ]
+     ],
+     "num": "L1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 6,
+     "pts": [
+      [
+       180,
+       110
+      ],
+      [
+       180,
+       180
+      ]
+     ],
+     "num": "L2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 7,
+     "pts": [
+      [
+       200,
+       110
+      ],
+      [
+       200,
+       180
+      ]
+     ],
+     "num": "L3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 10,
+     "pts": [
+      [
+       160,
+       220
+      ],
+      [
+       160,
+       230
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 37,
+     "pts": [
+      [
+       160,
+       230
+      ],
+      [
+       160,
+       250
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 14,
+     "pts": [
+      [
+       160,
+       250
+      ],
+      [
+       160,
+       300
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 11,
+     "pts": [
+      [
+       180,
+       220
+      ],
+      [
+       180,
+       260
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 16,
+     "pts": [
+      [
+       180,
+       260
+      ],
+      [
+       180,
+       300
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 12,
+     "pts": [
+      [
+       200,
+       220
+      ],
+      [
+       200,
+       270
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 18,
+     "pts": [
+      [
+       200,
+       270
+      ],
+      [
+       200,
+       300
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 13,
+     "pts": [
+      [
+       160,
+       250
+      ],
+      [
+       440,
+       250
+      ],
+      [
+       440,
+       300
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 15,
+     "pts": [
+      [
+       180,
+       260
+      ],
+      [
+       420,
+       260
+      ],
+      [
+       420,
+       300
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 17,
+     "pts": [
+      [
+       200,
+       270
+      ],
+      [
+       400,
+       270
+      ],
+      [
+       400,
+       300
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 20,
+     "pts": [
+      [
+       160,
+       340
+      ],
+      [
+       160,
+       390
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 24,
+     "pts": [
+      [
+       160,
+       390
+      ],
+      [
+       160,
+       420
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 21,
+     "pts": [
+      [
+       180,
+       340
+      ],
+      [
+       180,
+       380
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 26,
+     "pts": [
+      [
+       180,
+       380
+      ],
+      [
+       180,
+       420
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 22,
+     "pts": [
+      [
+       200,
+       340
+      ],
+      [
+       200,
+       370
+      ]
+     ],
+     "num": "8",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 28,
+     "pts": [
+      [
+       200,
+       370
+      ],
+      [
+       200,
+       420
+      ]
+     ],
+     "num": "8",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 23,
+     "pts": [
+      [
+       400,
+       340
+      ],
+      [
+       400,
+       390
+      ],
+      [
+       160,
+       390
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 25,
+     "pts": [
+      [
+       420,
+       340
+      ],
+      [
+       420,
+       380
+      ],
+      [
+       180,
+       380
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 27,
+     "pts": [
+      [
+       440,
+       340
+      ],
+      [
+       440,
+       370
+      ],
+      [
+       200,
+       370
+      ]
+     ],
+     "num": "8",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 30,
+     "pts": [
+      [
+       160,
+       460
+      ],
+      [
+       160,
+       540
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 31,
+     "pts": [
+      [
+       180,
+       460
+      ],
+      [
+       180,
+       540
+      ]
+     ],
+     "num": "6",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 32,
+     "pts": [
+      [
+       200,
+       460
+      ],
+      [
+       200,
+       540
+      ]
+     ],
+     "num": "9",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 33,
+     "pts": [
+      [
+       240,
+       110
+      ],
+      [
+       240,
+       600
+      ],
+      [
+       210,
+       600
+      ],
+      [
+       210,
+       570
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 36,
+     "pts": [
+      [
+       160,
+       230
+      ],
+      [
+       560,
+       230
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 38,
+     "pts": [
+      [
+       220,
+       110
+      ],
+      [
+       220,
+       160
+      ],
+      [
+       560,
+       160
+      ]
+     ],
+     "num": "N",
+     "color": "",
+     "section": ""
+    }
+   ],
+   "notes": [
+    {
+     "id": 39,
+     "x": 620,
+     "y": 300,
+     "text": "KM2 croise L1 et L3 : le moteur tourne dans l'autre sens.\nKM1 et KM2 ne doivent jamais coller ensemble (court-circuit) :\nchaque bobine est verrouillée par un contact NF de l'autre (folio 2).",
+     "size": 9
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "title": "Commande : verrouillage électrique",
+   "indice": "A",
+   "date": "09/12/2026",
+   "elements": [
+    {
+     "id": 41,
+     "sym": "fprec",
+     "x": 100,
+     "y": 120,
+     "rot": 180,
+     "mirror": true,
+     "tag": "",
+     "label": "",
+     "params": {
+      "nom": "L1"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 42,
+     "sym": "fprec",
+     "x": 100,
+     "y": 90,
+     "rot": 180,
+     "mirror": true,
+     "tag": "",
+     "label": "",
+     "params": {
+      "nom": "N"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 43,
+     "sym": "disj2",
+     "x": 200,
+     "y": 180,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q2",
+     "label": "Protection commande",
+     "params": {
+      "In": "2"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 46,
+     "sym": "cthno",
+     "x": 200,
+     "y": 260,
+     "rot": 0,
+     "mirror": false,
+     "tag": "F1",
+     "label": "",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 47,
+     "sym": "bpnc",
+     "x": 200,
+     "y": 330,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S0",
+     "label": "Arrêt",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 50,
+     "sym": "bpno",
+     "x": 200,
+     "y": 430,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S1",
+     "label": "Avant",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 52,
+     "sym": "bpno",
+     "x": 480,
+     "y": 430,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S2",
+     "label": "Arrière",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 55,
+     "sym": "cnc",
+     "x": 200,
+     "y": 510,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM2",
+     "label": "Verrouillage",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 57,
+     "sym": "km",
+     "x": 200,
+     "y": 600,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM1",
+     "label": "Contacteur avant",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 59,
+     "sym": "cno",
+     "x": 280,
+     "y": 430,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM1",
+     "label": "Auto-maintien",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 64,
+     "sym": "cnc",
+     "x": 480,
+     "y": 510,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM1",
+     "label": "Verrouillage",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 66,
+     "sym": "km",
+     "x": 480,
+     "y": 600,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM2",
+     "label": "Contacteur arrière",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 68,
+     "sym": "cno",
+     "x": 560,
+     "y": 430,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM2",
+     "label": "Auto-maintien",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 77,
+     "sym": "cno",
+     "x": 800,
+     "y": 430,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM1",
+     "label": "",
+     "params": {
+      "num": "23-24"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 78,
+     "sym": "voyant",
+     "x": 800,
+     "y": 600,
+     "rot": 0,
+     "mirror": false,
+     "tag": "H1",
+     "label": "Marche avant",
+     "params": {
+      "couleur": "vert"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 80,
+     "sym": "cno",
+     "x": 900,
+     "y": 430,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KM2",
+     "label": "",
+     "params": {
+      "num": "23-24"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 81,
+     "sym": "voyant",
+     "x": 900,
+     "y": 600,
+     "rot": 0,
+     "mirror": false,
+     "tag": "H2",
+     "label": "Marche arrière",
+     "params": {
+      "couleur": "orange"
+     },
+     "fab": "",
+     "ref": ""
+    }
+   ],
+   "wires": [
+    {
+     "id": 44,
+     "pts": [
+      [
+       100,
+       120
+      ],
+      [
+       200,
+       120
+      ],
+      [
+       200,
+       160
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 45,
+     "pts": [
+      [
+       100,
+       90
+      ],
+      [
+       220,
+       90
+      ],
+      [
+       220,
+       160
+      ]
+     ],
+     "num": "N",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 48,
+     "pts": [
+      [
+       200,
+       200
+      ],
+      [
+       200,
+       230
+      ]
+     ],
+     "num": "10",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 84,
+     "pts": [
+      [
+       200,
+       230
+      ],
+      [
+       200,
+       240
+      ]
+     ],
+     "num": "10",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 49,
+     "pts": [
+      [
+       200,
+       280
+      ],
+      [
+       200,
+       310
+      ]
+     ],
+     "num": "11",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 51,
+     "pts": [
+      [
+       200,
+       350
+      ],
+      [
+       200,
+       380
+      ]
+     ],
+     "num": "12",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 54,
+     "pts": [
+      [
+       200,
+       380
+      ],
+      [
+       200,
+       395
+      ]
+     ],
+     "num": "12",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 61,
+     "pts": [
+      [
+       200,
+       395
+      ],
+      [
+       200,
+       410
+      ]
+     ],
+     "num": "12",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 53,
+     "pts": [
+      [
+       200,
+       380
+      ],
+      [
+       480,
+       380
+      ],
+      [
+       480,
+       395
+      ]
+     ],
+     "num": "12",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 70,
+     "pts": [
+      [
+       480,
+       395
+      ],
+      [
+       480,
+       410
+      ]
+     ],
+     "num": "12",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 56,
+     "pts": [
+      [
+       200,
+       450
+      ],
+      [
+       200,
+       470
+      ]
+     ],
+     "num": "13",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 63,
+     "pts": [
+      [
+       200,
+       470
+      ],
+      [
+       200,
+       490
+      ]
+     ],
+     "num": "13",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 58,
+     "pts": [
+      [
+       200,
+       530
+      ],
+      [
+       200,
+       580
+      ]
+     ],
+     "num": "14",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 60,
+     "pts": [
+      [
+       200,
+       395
+      ],
+      [
+       280,
+       395
+      ],
+      [
+       280,
+       410
+      ]
+     ],
+     "num": "12",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 62,
+     "pts": [
+      [
+       280,
+       450
+      ],
+      [
+       280,
+       470
+      ],
+      [
+       200,
+       470
+      ]
+     ],
+     "num": "13",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 65,
+     "pts": [
+      [
+       480,
+       450
+      ],
+      [
+       480,
+       470
+      ]
+     ],
+     "num": "16",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 72,
+     "pts": [
+      [
+       480,
+       470
+      ],
+      [
+       480,
+       490
+      ]
+     ],
+     "num": "16",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 67,
+     "pts": [
+      [
+       480,
+       530
+      ],
+      [
+       480,
+       580
+      ]
+     ],
+     "num": "17",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 69,
+     "pts": [
+      [
+       480,
+       395
+      ],
+      [
+       560,
+       395
+      ],
+      [
+       560,
+       410
+      ]
+     ],
+     "num": "12",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 71,
+     "pts": [
+      [
+       560,
+       450
+      ],
+      [
+       560,
+       470
+      ],
+      [
+       480,
+       470
+      ]
+     ],
+     "num": "16",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 73,
+     "pts": [
+      [
+       220,
+       200
+      ],
+      [
+       220,
+       220
+      ],
+      [
+       700,
+       220
+      ],
+      [
+       700,
+       660
+      ]
+     ],
+     "num": "15",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 74,
+     "pts": [
+      [
+       200,
+       620
+      ],
+      [
+       200,
+       660
+      ],
+      [
+       480,
+       660
+      ]
+     ],
+     "num": "15",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 76,
+     "pts": [
+      [
+       480,
+       660
+      ],
+      [
+       700,
+       660
+      ]
+     ],
+     "num": "15",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 75,
+     "pts": [
+      [
+       480,
+       620
+      ],
+      [
+       480,
+       660
+      ]
+     ],
+     "num": "15",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 79,
+     "pts": [
+      [
+       800,
+       450
+      ],
+      [
+       800,
+       580
+      ]
+     ],
+     "num": "18",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 82,
+     "pts": [
+      [
+       900,
+       450
+      ],
+      [
+       900,
+       580
+      ]
+     ],
+     "num": "19",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 83,
+     "pts": [
+      [
+       200,
+       230
+      ],
+      [
+       800,
+       230
+      ]
+     ],
+     "num": "10",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 86,
+     "pts": [
+      [
+       800,
+       230
+      ],
+      [
+       900,
+       230
+      ],
+      [
+       900,
+       410
+      ]
+     ],
+     "num": "10",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 85,
+     "pts": [
+      [
+       800,
+       230
+      ],
+      [
+       800,
+       410
+      ]
+     ],
+     "num": "10",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 87,
+     "pts": [
+      [
+       800,
+       620
+      ],
+      [
+       800,
+       660
+      ]
+     ],
+     "num": "15",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 89,
+     "pts": [
+      [
+       800,
+       660
+      ],
+      [
+       700,
+       660
+      ]
+     ],
+     "num": "15",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 88,
+     "pts": [
+      [
+       900,
+       620
+      ],
+      [
+       900,
+       660
+      ],
+      [
+       800,
+       660
+      ]
+     ],
+     "num": "15",
+     "color": "",
+     "section": ""
+    }
+   ],
+   "notes": [
+    {
+     "id": 90,
+     "x": 300,
+     "y": 720,
+     "text": "Essai : F5. Clic S1 : marche avant. Clic S2 pendant la marche avant : rien (verrouillage).\nClic S0 (arrêt), puis S2 : marche arrière, le moteur tourne dans l'autre sens.",
+     "size": 9
+    }
+   ]
+  }
+ ],
+ "symbols": {}
+}

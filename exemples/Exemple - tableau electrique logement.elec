@@ -1,0 +1,1059 @@
+{
+ "format": "editeur-elec",
+ "version": 1,
+ "title": "Exemple : tableau électrique d'un logement (NF C 15-100)",
+ "author": "",
+ "company": "",
+ "next_id": 63,
+ "folios": [
+  {
+   "id": 2,
+   "title": "Tableau : 2 rangées sous différentiel 30 mA",
+   "indice": "A",
+   "date": "09/12/2026",
+   "elements": [
+    {
+     "id": 3,
+     "sym": "res1",
+     "x": 120,
+     "y": 90,
+     "rot": 0,
+     "mirror": false,
+     "tag": "G1",
+     "label": "Compteur",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 4,
+     "sym": "ddiff2",
+     "x": 100,
+     "y": 170,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q0",
+     "label": "Disjoncteur de branchement 500 mA",
+     "params": {
+      "In": "45",
+      "IDn": "500"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 7,
+     "sym": "diff2",
+     "x": 100,
+     "y": 280,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q10",
+     "label": "Interrupteur différentiel 30 mA type AC",
+     "params": {
+      "In": "40",
+      "IDn": "30"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 8,
+     "sym": "diff2",
+     "x": 600,
+     "y": 280,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q20",
+     "label": "Interrupteur différentiel 30 mA type A",
+     "params": {
+      "In": "40",
+      "IDn": "30"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 15,
+     "sym": "disj2",
+     "x": 100,
+     "y": 400,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q1",
+     "label": "Éclairage",
+     "params": {
+      "In": "10"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 16,
+     "sym": "disj2",
+     "x": 220,
+     "y": 400,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q2",
+     "label": "Prises",
+     "params": {
+      "In": "16"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 17,
+     "sym": "disj2",
+     "x": 340,
+     "y": 400,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q3",
+     "label": "Lave-linge",
+     "params": {
+      "In": "20"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 28,
+     "sym": "disj2",
+     "x": 600,
+     "y": 400,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q4",
+     "label": "Radiateur",
+     "params": {
+      "In": "16"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 29,
+     "sym": "disj2",
+     "x": 720,
+     "y": 400,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q5",
+     "label": "Chauffe-eau",
+     "params": {
+      "In": "20"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 36,
+     "sym": "inter",
+     "x": 100,
+     "y": 480,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S1",
+     "label": "Interrupteur",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 37,
+     "sym": "lampe",
+     "x": 100,
+     "y": 580,
+     "rot": 0,
+     "mirror": false,
+     "tag": "E1",
+     "label": "Plafonnier",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 41,
+     "sym": "prise",
+     "x": 230,
+     "y": 520,
+     "rot": 0,
+     "mirror": false,
+     "tag": "XS1",
+     "label": "Prises séjour",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 42,
+     "sym": "prise",
+     "x": 350,
+     "y": 520,
+     "rot": 0,
+     "mirror": false,
+     "tag": "XS2",
+     "label": "Prise lave-linge",
+     "params": {
+      "appareil": "2200"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 47,
+     "sym": "radiat",
+     "x": 600,
+     "y": 520,
+     "rot": 0,
+     "mirror": false,
+     "tag": "E2",
+     "label": "Radiateur",
+     "params": {
+      "P": "1500"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 48,
+     "sym": "radiat",
+     "x": 720,
+     "y": 520,
+     "rot": 0,
+     "mirror": false,
+     "tag": "E3",
+     "label": "Chauffe-eau",
+     "params": {
+      "P": "2200"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 60,
+     "sym": "terre",
+     "x": 940,
+     "y": 500,
+     "rot": 0,
+     "mirror": false,
+     "tag": "",
+     "label": "Piquet de terre",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    }
+   ],
+   "wires": [
+    {
+     "id": 5,
+     "pts": [
+      [
+       100,
+       100
+      ],
+      [
+       100,
+       150
+      ]
+     ],
+     "num": "L",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 6,
+     "pts": [
+      [
+       120,
+       100
+      ],
+      [
+       120,
+       150
+      ]
+     ],
+     "num": "N",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 9,
+     "pts": [
+      [
+       100,
+       190
+      ],
+      [
+       100,
+       220
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 12,
+     "pts": [
+      [
+       100,
+       220
+      ],
+      [
+       100,
+       260
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 10,
+     "pts": [
+      [
+       120,
+       190
+      ],
+      [
+       120,
+       230
+      ]
+     ],
+     "num": "6",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 14,
+     "pts": [
+      [
+       120,
+       230
+      ],
+      [
+       120,
+       260
+      ]
+     ],
+     "num": "6",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 11,
+     "pts": [
+      [
+       100,
+       220
+      ],
+      [
+       600,
+       220
+      ],
+      [
+       600,
+       260
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 13,
+     "pts": [
+      [
+       120,
+       230
+      ],
+      [
+       620,
+       230
+      ],
+      [
+       620,
+       260
+      ]
+     ],
+     "num": "6",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 18,
+     "pts": [
+      [
+       100,
+       300
+      ],
+      [
+       100,
+       340
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 21,
+     "pts": [
+      [
+       100,
+       340
+      ],
+      [
+       100,
+       380
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 19,
+     "pts": [
+      [
+       120,
+       300
+      ],
+      [
+       120,
+       350
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 23,
+     "pts": [
+      [
+       120,
+       350
+      ],
+      [
+       120,
+       380
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 20,
+     "pts": [
+      [
+       100,
+       340
+      ],
+      [
+       220,
+       340
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 25,
+     "pts": [
+      [
+       220,
+       340
+      ],
+      [
+       340,
+       340
+      ],
+      [
+       340,
+       380
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 22,
+     "pts": [
+      [
+       120,
+       350
+      ],
+      [
+       240,
+       350
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 27,
+     "pts": [
+      [
+       240,
+       350
+      ],
+      [
+       360,
+       350
+      ],
+      [
+       360,
+       380
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 24,
+     "pts": [
+      [
+       220,
+       340
+      ],
+      [
+       220,
+       380
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 26,
+     "pts": [
+      [
+       240,
+       350
+      ],
+      [
+       240,
+       380
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 30,
+     "pts": [
+      [
+       600,
+       300
+      ],
+      [
+       600,
+       340
+      ]
+     ],
+     "num": "12",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 33,
+     "pts": [
+      [
+       600,
+       340
+      ],
+      [
+       600,
+       380
+      ]
+     ],
+     "num": "12",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 31,
+     "pts": [
+      [
+       620,
+       300
+      ],
+      [
+       620,
+       350
+      ]
+     ],
+     "num": "15",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 35,
+     "pts": [
+      [
+       620,
+       350
+      ],
+      [
+       620,
+       380
+      ]
+     ],
+     "num": "15",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 32,
+     "pts": [
+      [
+       600,
+       340
+      ],
+      [
+       720,
+       340
+      ],
+      [
+       720,
+       380
+      ]
+     ],
+     "num": "12",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 34,
+     "pts": [
+      [
+       620,
+       350
+      ],
+      [
+       740,
+       350
+      ],
+      [
+       740,
+       380
+      ]
+     ],
+     "num": "15",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 38,
+     "pts": [
+      [
+       100,
+       420
+      ],
+      [
+       100,
+       460
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 39,
+     "pts": [
+      [
+       100,
+       500
+      ],
+      [
+       100,
+       560
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 40,
+     "pts": [
+      [
+       100,
+       600
+      ],
+      [
+       100,
+       630
+      ],
+      [
+       150,
+       630
+      ],
+      [
+       150,
+       440
+      ],
+      [
+       120,
+       440
+      ],
+      [
+       120,
+       420
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 43,
+     "pts": [
+      [
+       220,
+       420
+      ],
+      [
+       220,
+       500
+      ]
+     ],
+     "num": "8",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 44,
+     "pts": [
+      [
+       240,
+       420
+      ],
+      [
+       240,
+       500
+      ]
+     ],
+     "num": "9",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 45,
+     "pts": [
+      [
+       340,
+       420
+      ],
+      [
+       340,
+       500
+      ]
+     ],
+     "num": "10",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 46,
+     "pts": [
+      [
+       360,
+       420
+      ],
+      [
+       360,
+       500
+      ]
+     ],
+     "num": "11",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 49,
+     "pts": [
+      [
+       600,
+       420
+      ],
+      [
+       600,
+       500
+      ]
+     ],
+     "num": "13",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 50,
+     "pts": [
+      [
+       600,
+       540
+      ],
+      [
+       600,
+       560
+      ],
+      [
+       640,
+       560
+      ],
+      [
+       640,
+       440
+      ],
+      [
+       620,
+       440
+      ],
+      [
+       620,
+       420
+      ]
+     ],
+     "num": "14",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 51,
+     "pts": [
+      [
+       720,
+       420
+      ],
+      [
+       720,
+       500
+      ]
+     ],
+     "num": "16",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 52,
+     "pts": [
+      [
+       720,
+       540
+      ],
+      [
+       720,
+       560
+      ],
+      [
+       760,
+       560
+      ],
+      [
+       760,
+       440
+      ],
+      [
+       740,
+       440
+      ],
+      [
+       740,
+       420
+      ]
+     ],
+     "num": "17",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 53,
+     "pts": [
+      [
+       140,
+       100
+      ],
+      [
+       140,
+       130
+      ],
+      [
+       880,
+       130
+      ],
+      [
+       880,
+       400
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 62,
+     "pts": [
+      [
+       880,
+       400
+      ],
+      [
+       880,
+       480
+      ],
+      [
+       750,
+       480
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 59,
+     "pts": [
+      [
+       750,
+       480
+      ],
+      [
+       630,
+       480
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 57,
+     "pts": [
+      [
+       630,
+       480
+      ],
+      [
+       350,
+       480
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 55,
+     "pts": [
+      [
+       350,
+       480
+      ],
+      [
+       230,
+       480
+      ],
+      [
+       230,
+       500
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 54,
+     "pts": [
+      [
+       350,
+       500
+      ],
+      [
+       350,
+       480
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 56,
+     "pts": [
+      [
+       630,
+       520
+      ],
+      [
+       630,
+       480
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 58,
+     "pts": [
+      [
+       750,
+       520
+      ],
+      [
+       750,
+       480
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 61,
+     "pts": [
+      [
+       880,
+       400
+      ],
+      [
+       940,
+       400
+      ],
+      [
+       940,
+       480
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    }
+   ],
+   "notes": [
+    {
+     "id": 63,
+     "x": 160,
+     "y": 700,
+     "text": "Chaque rangée est protégée par un interrupteur différentiel 30 mA ; chaque circuit par son disjoncteur\n(10 A éclairage, 16 A prises, 20 A lave-linge et chauffe-eau). Essai : F5, branche les prises (clic).",
+     "size": 9
+    }
+   ]
+  }
+ ],
+ "symbols": {}
+}

@@ -1,0 +1,889 @@
+{
+ "format": "editeur-elec",
+ "version": 1,
+ "title": "Exemple : alimentation 24 V continu et commande par relais",
+ "author": "",
+ "company": "",
+ "next_id": 57,
+ "folios": [
+  {
+   "id": 2,
+   "title": "Alimentation 24 V DC et relais",
+   "indice": "A",
+   "date": "09/12/2026",
+   "elements": [
+    {
+     "id": 3,
+     "sym": "res1",
+     "x": 150,
+     "y": 100,
+     "rot": 0,
+     "mirror": false,
+     "tag": "G1",
+     "label": "Arrivée 230 V",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 4,
+     "sym": "terre",
+     "x": 230,
+     "y": 150,
+     "rot": 0,
+     "mirror": false,
+     "tag": "",
+     "label": "",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 6,
+     "sym": "disj2",
+     "x": 130,
+     "y": 190,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q1",
+     "label": "Protection alimentation",
+     "params": {
+      "In": "6"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 9,
+     "sym": "alimdc",
+     "x": 140,
+     "y": 300,
+     "rot": 0,
+     "mirror": false,
+     "tag": "T1",
+     "label": "Convertisseur 230 V AC / 24 V DC",
+     "params": {
+      "Vs": "24",
+      "P": "60"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 16,
+     "sym": "au",
+     "x": 300,
+     "y": 420,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S0",
+     "label": "Arrêt d'urgence",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 17,
+     "sym": "bpno",
+     "x": 300,
+     "y": 500,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S1",
+     "label": "Marche",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 18,
+     "sym": "ka",
+     "x": 300,
+     "y": 620,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KA1",
+     "label": "Relais 24 V",
+     "params": {
+      "V": "24"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 25,
+     "sym": "cno",
+     "x": 380,
+     "y": 500,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KA1",
+     "label": "Auto-maintien",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 30,
+     "sym": "cno",
+     "x": 500,
+     "y": 500,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KA1",
+     "label": "",
+     "params": {
+      "num": "23-24"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 31,
+     "sym": "voyant",
+     "x": 500,
+     "y": 600,
+     "rot": 0,
+     "mirror": false,
+     "tag": "H1",
+     "label": "Relais collé",
+     "params": {
+      "couleur": "vert",
+      "V": "24",
+      "P": "2"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 37,
+     "sym": "cno",
+     "x": 620,
+     "y": 500,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KA1",
+     "label": "",
+     "params": {
+      "num": "33-34"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 38,
+     "sym": "evanne",
+     "x": 620,
+     "y": 600,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Y1",
+     "label": "Électrovanne 24 V",
+     "params": {
+      "V": "24",
+      "P": "8"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 44,
+     "sym": "cnc",
+     "x": 740,
+     "y": 500,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KA1",
+     "label": "",
+     "params": {
+      "num": "41-42"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 45,
+     "sym": "voyant",
+     "x": 740,
+     "y": 600,
+     "rot": 0,
+     "mirror": false,
+     "tag": "H2",
+     "label": "Relais au repos",
+     "params": {
+      "couleur": "rouge",
+      "V": "24",
+      "P": "2"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 49,
+     "sym": "cno",
+     "x": 880,
+     "y": 500,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KA1",
+     "label": "",
+     "params": {
+      "num": "53-54"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 50,
+     "sym": "lampe",
+     "x": 880,
+     "y": 600,
+     "rot": 0,
+     "mirror": false,
+     "tag": "E1",
+     "label": "Éclairage 230 V",
+     "params": {
+      "V": "230",
+      "P": "60"
+     },
+     "fab": "",
+     "ref": ""
+    }
+   ],
+   "wires": [
+    {
+     "id": 5,
+     "pts": [
+      [
+       170,
+       110
+      ],
+      [
+       170,
+       130
+      ],
+      [
+       230,
+       130
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 7,
+     "pts": [
+      [
+       130,
+       110
+      ],
+      [
+       130,
+       170
+      ]
+     ],
+     "num": "L",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 8,
+     "pts": [
+      [
+       150,
+       110
+      ],
+      [
+       150,
+       170
+      ]
+     ],
+     "num": "N",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 10,
+     "pts": [
+      [
+       130,
+       210
+      ],
+      [
+       130,
+       240
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 52,
+     "pts": [
+      [
+       130,
+       240
+      ],
+      [
+       130,
+       270
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 11,
+     "pts": [
+      [
+       150,
+       210
+      ],
+      [
+       150,
+       250
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 55,
+     "pts": [
+      [
+       150,
+       250
+      ],
+      [
+       150,
+       270
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 12,
+     "pts": [
+      [
+       130,
+       330
+      ],
+      [
+       130,
+       360
+      ],
+      [
+       300,
+       360
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 20,
+     "pts": [
+      [
+       300,
+       360
+      ],
+      [
+       500,
+       360
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 33,
+     "pts": [
+      [
+       500,
+       360
+      ],
+      [
+       620,
+       360
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 40,
+     "pts": [
+      [
+       620,
+       360
+      ],
+      [
+       740,
+       360
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 13,
+     "pts": [
+      [
+       150,
+       330
+      ],
+      [
+       150,
+       680
+      ],
+      [
+       300,
+       680
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 24,
+     "pts": [
+      [
+       300,
+       680
+      ],
+      [
+       500,
+       680
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 36,
+     "pts": [
+      [
+       500,
+       680
+      ],
+      [
+       620,
+       680
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 43,
+     "pts": [
+      [
+       620,
+       680
+      ],
+      [
+       740,
+       680
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 19,
+     "pts": [
+      [
+       300,
+       360
+      ],
+      [
+       300,
+       400
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 21,
+     "pts": [
+      [
+       300,
+       440
+      ],
+      [
+       300,
+       460
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 27,
+     "pts": [
+      [
+       300,
+       460
+      ],
+      [
+       300,
+       480
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 22,
+     "pts": [
+      [
+       300,
+       520
+      ],
+      [
+       300,
+       560
+      ]
+     ],
+     "num": "6",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 29,
+     "pts": [
+      [
+       300,
+       560
+      ],
+      [
+       300,
+       600
+      ]
+     ],
+     "num": "6",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 23,
+     "pts": [
+      [
+       300,
+       640
+      ],
+      [
+       300,
+       680
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 26,
+     "pts": [
+      [
+       300,
+       460
+      ],
+      [
+       380,
+       460
+      ],
+      [
+       380,
+       480
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 28,
+     "pts": [
+      [
+       380,
+       520
+      ],
+      [
+       380,
+       560
+      ],
+      [
+       300,
+       560
+      ]
+     ],
+     "num": "6",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 32,
+     "pts": [
+      [
+       500,
+       360
+      ],
+      [
+       500,
+       480
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 34,
+     "pts": [
+      [
+       500,
+       520
+      ],
+      [
+       500,
+       580
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 35,
+     "pts": [
+      [
+       500,
+       620
+      ],
+      [
+       500,
+       680
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 39,
+     "pts": [
+      [
+       620,
+       360
+      ],
+      [
+       620,
+       480
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 41,
+     "pts": [
+      [
+       620,
+       520
+      ],
+      [
+       620,
+       580
+      ]
+     ],
+     "num": "8",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 42,
+     "pts": [
+      [
+       620,
+       620
+      ],
+      [
+       620,
+       680
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 46,
+     "pts": [
+      [
+       740,
+       360
+      ],
+      [
+       740,
+       480
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 47,
+     "pts": [
+      [
+       740,
+       520
+      ],
+      [
+       740,
+       580
+      ]
+     ],
+     "num": "9",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 48,
+     "pts": [
+      [
+       740,
+       620
+      ],
+      [
+       740,
+       680
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 51,
+     "pts": [
+      [
+       130,
+       240
+      ],
+      [
+       880,
+       240
+      ],
+      [
+       880,
+       480
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 53,
+     "pts": [
+      [
+       880,
+       520
+      ],
+      [
+       880,
+       580
+      ]
+     ],
+     "num": "10",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 54,
+     "pts": [
+      [
+       150,
+       250
+      ],
+      [
+       980,
+       250
+      ],
+      [
+       980,
+       650
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 56,
+     "pts": [
+      [
+       880,
+       620
+      ],
+      [
+       880,
+       650
+      ],
+      [
+       980,
+       650
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    }
+   ],
+   "notes": [
+    {
+     "id": 14,
+     "x": 760,
+     "y": 365,
+     "text": "+24 V",
+     "size": 9
+    },
+    {
+     "id": 15,
+     "x": 760,
+     "y": 685,
+     "text": "0 V",
+     "size": 9
+    },
+    {
+     "id": 57,
+     "x": 520,
+     "y": 120,
+     "text": "Essai : F5, puis clic sur S1 (Marche) : KA1 colle et reste collé (auto-maintien).\nClic sur S0 (arrêt d'urgence) : tout s'arrête. Points BLEUS = courant continu,\npoints JAUNES = alternatif (la lampe 230 V commandée par le contact 53-54).",
+     "size": 9
+    }
+   ]
+  }
+ ],
+ "symbols": {}
+}

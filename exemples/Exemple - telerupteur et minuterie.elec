@@ -1,0 +1,940 @@
+{
+ "format": "editeur-elec",
+ "version": 1,
+ "title": "Exemple : télérupteur et minuterie d'escalier",
+ "author": "",
+ "company": "",
+ "next_id": 58,
+ "folios": [
+  {
+   "id": 2,
+   "title": "Télérupteur (séjour) et minuterie (escalier)",
+   "indice": "A",
+   "date": "09/12/2026",
+   "elements": [
+    {
+     "id": 3,
+     "sym": "res1",
+     "x": 150,
+     "y": 100,
+     "rot": 0,
+     "mirror": false,
+     "tag": "G1",
+     "label": "Logement",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 4,
+     "sym": "terre",
+     "x": 230,
+     "y": 150,
+     "rot": 0,
+     "mirror": false,
+     "tag": "",
+     "label": "",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 6,
+     "sym": "diff2",
+     "x": 130,
+     "y": 190,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q10",
+     "label": "Différentiel 30 mA",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 9,
+     "sym": "disj2",
+     "x": 130,
+     "y": 290,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q1",
+     "label": "Séjour",
+     "params": {
+      "In": "10"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 10,
+     "sym": "disj2",
+     "x": 530,
+     "y": 290,
+     "rot": 0,
+     "mirror": false,
+     "tag": "Q2",
+     "label": "Escalier",
+     "params": {
+      "In": "10"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 18,
+     "sym": "bpdom",
+     "x": 130,
+     "y": 400,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S11",
+     "label": "Poussoir 1",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 19,
+     "sym": "bpdom",
+     "x": 210,
+     "y": 400,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S12",
+     "label": "Poussoir 2",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 20,
+     "sym": "bpdom",
+     "x": 290,
+     "y": 400,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S13",
+     "label": "Poussoir 3",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 25,
+     "sym": "telerupt",
+     "x": 130,
+     "y": 520,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KL1",
+     "label": "Télérupteur",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 33,
+     "sym": "cno",
+     "x": 340,
+     "y": 420,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KL1",
+     "label": "",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 34,
+     "sym": "lampe",
+     "x": 340,
+     "y": 520,
+     "rot": 0,
+     "mirror": false,
+     "tag": "E1",
+     "label": "Plafonnier séjour",
+     "params": {
+      "P": "60"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 41,
+     "sym": "bpdom",
+     "x": 530,
+     "y": 400,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S21",
+     "label": "Poussoir 1",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 42,
+     "sym": "bpdom",
+     "x": 610,
+     "y": 400,
+     "rot": 0,
+     "mirror": false,
+     "tag": "S22",
+     "label": "Poussoir 2",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 45,
+     "sym": "minut",
+     "x": 530,
+     "y": 520,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KT1",
+     "label": "Minuterie",
+     "params": {
+      "t": "8"
+     },
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 51,
+     "sym": "cno",
+     "x": 720,
+     "y": 420,
+     "rot": 0,
+     "mirror": false,
+     "tag": "KT1",
+     "label": "",
+     "params": {},
+     "fab": "",
+     "ref": ""
+    },
+    {
+     "id": 52,
+     "sym": "lampe",
+     "x": 720,
+     "y": 520,
+     "rot": 0,
+     "mirror": false,
+     "tag": "E2",
+     "label": "Éclairage escalier",
+     "params": {
+      "P": "60"
+     },
+     "fab": "",
+     "ref": ""
+    }
+   ],
+   "wires": [
+    {
+     "id": 5,
+     "pts": [
+      [
+       170,
+       110
+      ],
+      [
+       170,
+       130
+      ],
+      [
+       230,
+       130
+      ]
+     ],
+     "num": "PE",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 7,
+     "pts": [
+      [
+       130,
+       110
+      ],
+      [
+       130,
+       170
+      ]
+     ],
+     "num": "L",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 8,
+     "pts": [
+      [
+       150,
+       110
+      ],
+      [
+       150,
+       170
+      ]
+     ],
+     "num": "N",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 11,
+     "pts": [
+      [
+       130,
+       210
+      ],
+      [
+       130,
+       240
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 14,
+     "pts": [
+      [
+       130,
+       240
+      ],
+      [
+       130,
+       270
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 12,
+     "pts": [
+      [
+       150,
+       210
+      ],
+      [
+       150,
+       250
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 16,
+     "pts": [
+      [
+       150,
+       250
+      ],
+      [
+       150,
+       270
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 13,
+     "pts": [
+      [
+       130,
+       240
+      ],
+      [
+       530,
+       240
+      ],
+      [
+       530,
+       270
+      ]
+     ],
+     "num": "1",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 15,
+     "pts": [
+      [
+       150,
+       250
+      ],
+      [
+       550,
+       250
+      ],
+      [
+       550,
+       270
+      ]
+     ],
+     "num": "5",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 17,
+     "pts": [
+      [
+       130,
+       310
+      ],
+      [
+       130,
+       340
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 36,
+     "pts": [
+      [
+       130,
+       340
+      ],
+      [
+       130,
+       350
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 22,
+     "pts": [
+      [
+       130,
+       350
+      ],
+      [
+       130,
+       380
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 21,
+     "pts": [
+      [
+       130,
+       350
+      ],
+      [
+       210,
+       350
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 24,
+     "pts": [
+      [
+       210,
+       350
+      ],
+      [
+       290,
+       350
+      ],
+      [
+       290,
+       380
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 23,
+     "pts": [
+      [
+       210,
+       350
+      ],
+      [
+       210,
+       380
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 26,
+     "pts": [
+      [
+       130,
+       420
+      ],
+      [
+       130,
+       460
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 28,
+     "pts": [
+      [
+       130,
+       460
+      ],
+      [
+       130,
+       500
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 27,
+     "pts": [
+      [
+       290,
+       420
+      ],
+      [
+       290,
+       460
+      ],
+      [
+       210,
+       460
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 30,
+     "pts": [
+      [
+       210,
+       460
+      ],
+      [
+       130,
+       460
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 29,
+     "pts": [
+      [
+       210,
+       420
+      ],
+      [
+       210,
+       460
+      ]
+     ],
+     "num": "3",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 31,
+     "pts": [
+      [
+       150,
+       310
+      ],
+      [
+       150,
+       330
+      ],
+      [
+       400,
+       330
+      ],
+      [
+       400,
+       600
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 39,
+     "pts": [
+      [
+       400,
+       600
+      ],
+      [
+       400,
+       620
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 32,
+     "pts": [
+      [
+       130,
+       540
+      ],
+      [
+       130,
+       620
+      ],
+      [
+       400,
+       620
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 35,
+     "pts": [
+      [
+       130,
+       340
+      ],
+      [
+       340,
+       340
+      ],
+      [
+       340,
+       400
+      ]
+     ],
+     "num": "2",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 37,
+     "pts": [
+      [
+       340,
+       440
+      ],
+      [
+       340,
+       500
+      ]
+     ],
+     "num": "6",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 38,
+     "pts": [
+      [
+       340,
+       540
+      ],
+      [
+       340,
+       600
+      ],
+      [
+       400,
+       600
+      ]
+     ],
+     "num": "4",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 40,
+     "pts": [
+      [
+       530,
+       310
+      ],
+      [
+       530,
+       340
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 54,
+     "pts": [
+      [
+       530,
+       340
+      ],
+      [
+       530,
+       350
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 44,
+     "pts": [
+      [
+       530,
+       350
+      ],
+      [
+       530,
+       380
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 43,
+     "pts": [
+      [
+       530,
+       350
+      ],
+      [
+       610,
+       350
+      ],
+      [
+       610,
+       380
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 46,
+     "pts": [
+      [
+       530,
+       420
+      ],
+      [
+       530,
+       460
+      ]
+     ],
+     "num": "8",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 48,
+     "pts": [
+      [
+       530,
+       460
+      ],
+      [
+       530,
+       500
+      ]
+     ],
+     "num": "8",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 47,
+     "pts": [
+      [
+       610,
+       420
+      ],
+      [
+       610,
+       460
+      ],
+      [
+       530,
+       460
+      ]
+     ],
+     "num": "8",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 49,
+     "pts": [
+      [
+       550,
+       310
+      ],
+      [
+       550,
+       330
+      ],
+      [
+       800,
+       330
+      ],
+      [
+       800,
+       600
+      ]
+     ],
+     "num": "9",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 57,
+     "pts": [
+      [
+       800,
+       600
+      ],
+      [
+       800,
+       620
+      ]
+     ],
+     "num": "9",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 50,
+     "pts": [
+      [
+       530,
+       540
+      ],
+      [
+       530,
+       620
+      ],
+      [
+       800,
+       620
+      ]
+     ],
+     "num": "9",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 53,
+     "pts": [
+      [
+       530,
+       340
+      ],
+      [
+       720,
+       340
+      ],
+      [
+       720,
+       400
+      ]
+     ],
+     "num": "7",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 55,
+     "pts": [
+      [
+       720,
+       440
+      ],
+      [
+       720,
+       500
+      ]
+     ],
+     "num": "10",
+     "color": "",
+     "section": ""
+    },
+    {
+     "id": 56,
+     "pts": [
+      [
+       720,
+       540
+      ],
+      [
+       720,
+       600
+      ],
+      [
+       800,
+       600
+      ]
+     ],
+     "num": "9",
+     "color": "",
+     "section": ""
+    }
+   ],
+   "notes": [
+    {
+     "id": 58,
+     "x": 160,
+     "y": 700,
+     "text": "Télérupteur : chaque appui sur un poussoir (S11, S12, S13) allume ou éteint le plafonnier.\nMinuterie : un appui sur S21 ou S22 allume l'escalier pendant 8 s, puis il s'éteint seul.",
+     "size": 9
+    }
+   ]
+  }
+ ],
+ "symbols": {}
+}
