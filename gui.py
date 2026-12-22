@@ -162,28 +162,14 @@ class ElementItem(QGraphicsItem):
         if el.label:
             self.lines.append((el.label, font(8), "#555555"))
         self.xref_start = len(self.lines)
-        if not (s and s["kind"] == "link"):   # un renvoi affiche sa référence croisée à la place de son nom
-            for x in self.win.xref.get(el.id, []):
-                self.lines.append((x, font(7), "#1E50A0"))
+        for x in self.win.xref.get(el.id, []):
+            self.lines.append((x, font(7), "#1E50A0"))
         fm_h = sum(QFontMetricsF(f).height() for _, f, _ in self.lines)
         wmax = max([QFontMetricsF(f).horizontalAdvance(t) for t, f, _ in self.lines] or [0])
         self.text_pos = QPointF(self.body.right() + 5, self.body.center().y() - fm_h / 2)
         self.text_rect = QRectF(self.text_pos.x(), self.text_pos.y(), wmax + 2, fm_h + 2)
         self.leader = False
         self.rect = self.body.united(self.text_rect).adjusted(-30, -30, 30, 30)
-        if s and s["kind"] == "link":
-            self.rect = self.rect.adjusted(-60, 0, 60, 0)
-
-    def link_text(self):
-        """Texte d'un renvoi : la référence croisée (« /2-2A ») du renvoi lié, sinon son nom. Renvoie (x, y, texte)."""
-        el = self.el
-        refs = [r.split(" ", 1)[1] for r in self.win.xref.get(el.id, []) if r[:1] in "→←" and " " in r]
-        text = " ".join(refs) if refs else str(el.param("nom", ""))
-        w = QFontMetricsF(font(9)).horizontalAdvance(text)
-        nx, ny = el.symbol().get("name_at", (29, 0))
-        nx = (14 + w / 2) * (1 if nx > 0 else -1)
-        x, y = M.transform(el, nx, ny)
-        return x, y, text
 
     def inner_text_rects(self):
         """Textes dessinés par le symbole lui-même (coordonnées de la page)."""
@@ -201,9 +187,6 @@ class ElementItem(QGraphicsItem):
             if prim[0] == "T":
                 x, y = M.transform(el, prim[1], prim[2])
                 add(x, y, tr(prim[3]), prim[4])
-        if s["kind"] == "link":
-            x, y, t = self.link_text()
-            add(x, y, t, 9)
         return out
 
     def text_size(self):
@@ -329,9 +312,6 @@ class ElementItem(QGraphicsItem):
             if prim[0] == "T":
                 x, y = M.transform(el, prim[1], prim[2])
                 draw_text_centered(p, x - el.x, y - el.y, tr(prim[3]), prim[4], color)
-        if k == "link":
-            x, y, t = self.link_text()
-            draw_text_centered(p, x - el.x, y - el.y, t, 9, color)
         # repère, fonction, références croisées
         if self.leader and self.lines:
             b, t = self.body, self.text_rect
