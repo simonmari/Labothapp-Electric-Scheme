@@ -381,19 +381,51 @@ class ElementItem(QGraphicsItem):
 
 
 class WireItem(QGraphicsItem):
-    def __init__(self, win, wire):
+    def __init__(self, win, wire, wires=None):
         super().__init__()
-        self.win, self.wire = win, wire
+        self.win, self.wire, self.wires = win, wire, wires
         self.setFlag(QGraphicsItem.ItemIsSelectable)
         self.setZValue(2)
         self.refresh()
+
+    HOP = 4   # rayon des ponts aux croisements
+
+    def crossings(self, a, b):
+        """Abscisses où le segment horizontal a-b croise (sans connexion) un segment vertical d'un autre fil."""
+        y, x0, x1 = a[1], min(a[0], b[0]), max(a[0], b[0])
+        xs = set()
+        for o in (self.wires or []):
+            if o is self.wire:
+                continue
+            op = o.pts
+            for i in range(len(op) - 1):
+                c, d = op[i], op[i + 1]
+                if c[0] != d[0]:
+                    continue
+                cx = c[0]
+                if x0 + self.HOP < cx < x1 - self.HOP and min(c[1], d[1]) < y < max(c[1], d[1]):
+                    xs.add(cx)
+        xs = sorted(xs)
+        # deux ponts qui se chevaucheraient : on garde le premier
+        out = []
+        for x in xs:
+            if not out or x - out[-1] > 2 * self.HOP + 1:
+                out.append(x)
+        return out
 
     def refresh(self):
         self.prepareGeometryChange()
         path = QPainterPath()
         pts = self.wire.pts
         path.moveTo(*pts[0])
-        for q in pts[1:]:
+        r = self.HOP
+        for a, q in zip(pts, pts[1:]):
+            if a[1] == q[1] and a[0] != q[0]:
+                right = q[0] > a[0]
+                xs = self.crossings(a, q)
+                for cx in (xs if right else reversed(xs)):
+                    path.lineTo(cx + (-r if right else r), a[1])
+                    path.arcTo(QRectF(cx - r, a[1] - r, 2 * r, 2 * r), 180 if right else 0, -180 if right else 180)
             path.lineTo(*q)
         self.path = path
         st = QPainterPathStroker()
@@ -702,7 +734,7 @@ class FolioScene(QGraphicsScene):
             self.addItem(ElementItem(self.win, e))
         for w in f.wires:
             if len(w.pts) >= 2:
-                self.addItem(WireItem(self.win, w))
+                self.addItem(WireItem(self.win, w, f.wires))
         for n in f.notes:
             self.addItem(NoteItem(self.win, n))
         self.layout_texts()
@@ -1220,7 +1252,9 @@ class FolioView(QGraphicsView):
                 elif a[0] == b[0]:
                     a[0] += dx; b[0] += dx
                 w.pts = pts
-            item.refresh()
+            for it in sc.items():
+                if isinstance(it, WireItem):
+                    it.refresh()
             sc.update()
         return step
 
