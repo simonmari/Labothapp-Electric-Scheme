@@ -283,11 +283,11 @@ add("borne", "Borne", "Raccordement", "X", "borne", [C(0, 0, 4), L(0, -10, 0, -4
 # Renvois de folio comme dans QElectroTech : un « folio suivant » (le circuit part vers un autre folio)
 # est lié à un seul « folio précédent » (le circuit arrive d'un autre folio), par leur nom.
 add("fsuiv", "Renvoi folio suivant", "Raccordement", "", "link",
-    [P([(0, -8), (42, -8), (52, 0), (42, 8), (0, 8)], closed=True)], [["1", 0, 0, "W"]], {"nom": "A"},
-    link="next", name_at=(23, 0))
+    [P([(0, -6), (12, 0), (0, 6)], closed=True)], [["1", 0, 0, "W"]], {"nom": "A"},
+    link="next", name_at=(24, 0))
 add("fprec", "Renvoi folio précédent", "Raccordement", "", "link",
-    [P([(-52, -8), (-10, -8), (0, 0), (-10, 8), (-52, 8)], closed=True)], [["1", 0, 0, "E"]], {"nom": "A"},
-    link="prev", name_at=(-29, 0))
+    [P([(-12, -6), (0, 0), (-12, 6)], closed=True)], [["1", 0, 0, "E"]], {"nom": "A"},
+    link="prev", name_at=(-24, 0))
 # ancien renvoi sans sens : n'est plus proposé, converti à l'ouverture (model.migrate_links)
 add("renvoi", "Renvoi de folio (ancien)", "Raccordement", "", "link",
     [P([(0, 0), (8, -8), (50, -8), (50, 8), (8, 8)], closed=True)], [["1", 0, 0, "W"]], {"nom": "A"},
